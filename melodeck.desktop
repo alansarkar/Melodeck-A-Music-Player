@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Melodeck
+Comment=Play your local music
+Exec=melodeck
+Icon=melodeck
+StartupWMClass=melodeck
+Categories=AudioVideo;Audio;Player;
